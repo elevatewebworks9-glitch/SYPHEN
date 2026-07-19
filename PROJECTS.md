@@ -20,6 +20,9 @@ This is the lookup table SYPHEN uses when you say things like "open the Elevate 
   `email.js`, `SUPABASE_SETUP.md`, `DEPLOY.md`
 - **Note:** `D:\Claude\Elevate-Webworks` is an older duplicate snapshot from 2026-05-26 — not
   the canonical repo. Don't edit it; ask Omar before archiving/deleting it.
+- **Supabase:** project `vyjbfiuxjndnjlszmsqf`. MCP connected and authenticated (2026-07-20,
+  confirmed via `claude mcp list`). Local `.env` has `SUPABASE_URL` and `SUPABASE_ANON_KEY`
+  filled in; `SUPABASE_SERVICE_ROLE_KEY` still needed for the app's own writes.
 
 ### Ingoplan
 - **Path:** `D:\Work\ingoplan full`
@@ -38,6 +41,8 @@ This is the lookup table SYPHEN uses when you say things like "open the Elevate 
 - **Note:** `D:\Work\ingoplan-website` is an older, superseded Next.js attempt. `D:\Claude\INGOPLAN-Design`
   is planning documentation only (product requirements, architecture, DB schema, security,
   roadmap) — useful as background reading, not code.
+- **Supabase:** project `haouhywekttejdppadqy` (already configured in `server/.env`). MCP
+  connected and authenticated (confirmed 2026-07-20 via `claude mcp list`).
 
 ### Waraqah
 - **Path:** `D:\Work\Waraqah`

@@ -12,7 +12,7 @@ organization.
 - [x] Created `D:\Business\` and `D:\Content\` folder skeleton
 - [x] Created global `CLAUDE.md` so SYPHEN's persona/rules apply in every Claude Code session
 - [ ] `gh auth login` — GitHub CLI authentication (needs you, interactive browser step)
-- [ ] Connect Elevate & Ingoplan's Supabase projects (different account than Waraqah's)
+- [x] Connect Elevate & Ingoplan's Supabase projects (different account than Waraqah's)
 - [ ] Decide what to do with the stale `D:\Claude\Elevate-Webworks` duplicate
 
 **Access needed:** none beyond what's already available for read/edit/local-git work.

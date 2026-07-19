@@ -7,7 +7,7 @@ Status as of 2026-07-20. Split into what's already working vs. what needs setup.
 | Tool | What it's for | Notes |
 |---|---|---|
 | Claude Code (this) | The assistant itself — file access, code editing, git, terminal | Runs locally on this PC |
-| Supabase MCP | Direct database inspection/queries | Only sees the **Waraqah** project (`hsylofkkkyuhtmnlqvvo`, org `waraqahcenter2026@gmail.com`). Elevate's and Ingoplan's Supabase projects are on a different account — not visible to this connection yet |
+| Supabase MCP | Direct database inspection/queries | All three connected and authenticated (confirmed 2026-07-20 via `claude mcp list`): Waraqah (`hsylofkkkyuhtmnlqvvo`), Elevate (`vyjbfiuxjndnjlszmsqf`), Ingoplan (`haouhywekttejdppadqy`) |
 | Higgsfield MCP | Image/video generation, faceless Shorts studio, virality prediction, clipping | Real, working tool for the YouTube/TikTok content pipeline — see `CONTENT_WORKFLOW.md` |
 | Canva MCP | Designs, thumbnails, brand templates, exports | Useful for proposal covers, thumbnails, social graphics |
 | Local git | Version control on all three projects | Works locally; pushing to GitHub needs `gh auth login` (see below) |
@@ -18,7 +18,8 @@ Status as of 2026-07-20. Split into what's already working vs. what needs setup.
 | Tool | Why you need it | How to connect |
 |---|---|---|
 | GitHub CLI (`gh`) | Push, open PRs, manage issues from the terminal without a browser each time | Run `gh auth login` in a terminal, choose GitHub.com, HTTPS, authenticate via browser. One-time. |
-| Elevate & Ingoplan Supabase access | So SYPHEN can inspect/query those databases like it already can for Waraqah | Those projects are under a separate Supabase account. **Do not share that account's password** — either add that account to the Supabase MCP connector yourself (its own sign-in flow), or paste just the Project URL + anon key + service role key per project and I'll wire them into local `.env` files |
+| Elevate & Ingoplan Supabase access | So SYPHEN can inspect/query those databases like it already can for Waraqah | MCP config is wired (2026-07-20) — just needs `claude /mcp` run once per project to complete the OAuth sign-in (interactive, needs you) |
+| Elevate `SUPABASE_SERVICE_ROLE_KEY` | So the Elevate **app itself** (not SYPHEN's MCP access) can write to the DB in production | Get it from Supabase dashboard → Project Settings → API → `service_role` secret, paste it and I'll add it to `D:\Work\elevate-webworks\.env` (gitignored). This is separate from the MCP auth above — MCP querying will work without it |
 | Gmail (`omar.eldumairy@gmail.com`) | Drafting is possible without this; **sending** requires it | No one-click connector exists in this account (checked 2026-07-20) — needs the manual Google Cloud OAuth path, see "Email" below |
 | Google Calendar | Schedule/task tracking with real reminders instead of just markdown plans | Needs a Google Cloud project + OAuth consent screen + calendar scope, or a simpler connector if one becomes available in your Claude account |
 | Google Drive | If you want SYPHEN searching/organizing files that live in Drive, not just this PC | Needs Drive API OAuth, same Google Cloud project as Calendar |
