@@ -60,13 +60,9 @@ This is the lookup table SYPHEN uses when you say things like "open the Elevate 
 See [`FILE_ORGANIZATION.md`](FILE_ORGANIZATION.md) for the full folder map. Short version:
 `D:\Business\<ClientName>\Proposals|Contracts|Invoices\`.
 
-Existing proposal/contract files found scattered in `Downloads` during setup (2026-07-20) and
-**not yet moved** — ask before I move or copy them:
-- `Elevate Webworks Added Instructor Dashboard Proposal.pdf`
-- `Elevate_WebWorks Ecommerce_Proposa.pdf` / `_Updated.pdf`
-- `Elevate_Webworks_Client_Proposal.pdf` / `.docx`
-- `Elevate_Webworks_Updated_Proposal.pdf` / `_v2.pdf`
-- `Ingoplan_Client_Proposal.xlsx`
-- `Ingoplan_Final_Pricing_*.xlsx` (several pricing variants)
-- `INGOPLAN_Professional_Client_Proposal.xlsx` (and `(1)` copy)
-- `Ingoplan Checklist.pdf`, `INGOPLAN Mid-Development.pdf`
+All Elevate and Ingoplan proposal/pricing/checklist files that were scattered in `Downloads` were
+moved into `D:\Business\Elevate-WebWorks\Proposals\` and `D:\Business\Ingoplan\Proposals\` on
+2026-07-20 (9 files each — proposals, ecommerce proposals, pricing variants, checklists). Left in
+`Downloads` on request (not proposals): a TikTok clip, an Instagram reel, and a palette video for
+Elevate's marketing (candidates for `D:\Content` if wanted), plus two superseded code `.zip`
+archives (`ingoplan full.zip`, `ingoplan-website.zip`).
